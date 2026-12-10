@@ -102,7 +102,7 @@ Tested on live servers: Steam A2S (7 Days to Die, Garry's Mod, Project Zomboid),
 
 ## 📦 Installation
 
-1. In the admin area, open **Plugins** and import the plugin, or install it from the [Pelican Hub](https://hub.pelican.dev/plugins/player-manager).
+1. In the admin area, open **Plugins** and import the plugin, or install it from the [Pelican Hub](https://pelican.dev/plugins/player-manager).
 2. Players pages appear on the servers of recognised eggs. Check what was recognised in **Server → Player Manager**.
 
 Give subusers the **Players** permissions they need, and admin roles **Player Manager → View** (and **Update** to change the game of an egg).

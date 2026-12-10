@@ -31,7 +31,7 @@
                     @if ($this->canManage())
                         <x-slot name="afterHeader">{{ ($this->addToListAction)(['list' => $list]) }}</x-slot>
                     @endif
-                    <div style="display:grid;max-height:280px;overflow-y:auto">
+                    <div style="display:grid;max-height:280px;overflow-y:auto;overflow-x:hidden">
                         @forelse ($lists[$list] as $entry)
                             <div style="display:flex;align-items:center;gap:10px;font-size:.85rem;padding:4px 0;border-bottom:1px solid rgba(127,127,127,.15)">
                                 @if ($head = $this->service()->head($this->server(), $entry['name'], $entry['uuid']))

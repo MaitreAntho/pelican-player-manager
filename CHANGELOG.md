@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 - 2026-11-20
+
+- **Fixed**: a thin horizontal scrollbar could show up under the operators, whitelist and banned lists on Minecraft servers. It is gone.
+- **Fixed**: after the plugin was updated, a panel that caches its compiled views could keep showing the previous page and hide the new sections. The plugin now refreshes its own views once after each update, so an update shows up on its own. (If a section is still missing right after a manual install, run `php artisan view:clear`.)
+
 ## 1.1.0 - 2026-11-10
 
 - **Minecraft lists**: on Minecraft Java servers, the Players page shows the operators, the whitelist and the banned players, read from `ops.json`, `whitelist.json` and `banned-players.json`, even when nobody is online. Add a player to each list by name, or remove one in a click (needs the Manage permission).
